@@ -97,8 +97,7 @@ An education-focused web application designed to provide students with centraliz
 
 **Technologies:** PHP • MySQL • JavaScript • HTML5 • CSS3
 
-🌐 **Live Demo:** https://clintonproject.byethost7.com/kenya_education_platform/
-
+🌐
 ---
 
 ### 🛒 RukuShop
@@ -120,7 +119,7 @@ A database-driven e-commerce web application focused on product management, cust
 
 **Technologies:** PHP • MySQL • JavaScript • HTML5 • CSS3
 
-🌐 **Live Demo:** https://clintonproject.byethost7.com/RukuShop/
+🌐 **Live Demo:** https://zaforintu.com/
 
 ---
 
@@ -141,9 +140,7 @@ A fintech development project involving digital wallet functionality, transactio
 
 **Technologies:** PHP • MySQL • JavaScript • APIs
 
-🌐 **Live Demo:** https://clintonproject.byethost7.com/clintonfx
-
----
+🌐 
 
 ## 🧪 QA & Software Testing
 
