@@ -1,12 +1,12 @@
 # Hi, I'm Clinton Ochieng Onyango 👋
 
-### Junior Software Developer | Full-Stack Web Developer | PHP & JavaScript
+### Full-Stack Web Developer | PHP, JavaScript, React & Node.js | Manual QA Tester
 
-I'm a Computer Science student and junior software developer focused on building practical, user-focused web applications and solving real-world software problems.
+I'm a software developer focused on building practical, reliable and user-focused web applications. I have hands-on experience in frontend and backend development, database-driven systems, REST APIs, authentication, payment integrations and responsive web applications.
 
-I work across frontend and backend development, with hands-on experience building full-stack applications, REST APIs, database-driven systems, authentication systems, payment integrations, and responsive web interfaces.
+I also have experience in manual software testing, identifying defects, validating application functionality and documenting issues clearly.
 
-I enjoy turning ideas into functional software and continuously improving my software engineering skills through hands-on projects and real-world problem solving.
+I enjoy solving real-world problems through software engineering, building useful applications and continuously improving my technical skills.
 
 ---
 
@@ -14,193 +14,175 @@ I enjoy turning ideas into functional software and continuously improving my sof
 
 ### 💼 Job Application Tracker
 
-A full-stack web application designed to help job seekers organize, manage, and monitor their job applications from a centralized dashboard.
+A full-stack web application designed to help job seekers organize, manage and monitor their job applications through a centralized dashboard.
 
-### Tech Stack
+**Tech Stack**
 
-* React
-* Vite
-* JavaScript
-* Node.js
-* REST API
-* JWT Authentication
-* PostgreSQL
-* Neon
-* Axios
-* HTML5
-* CSS3
-* Git & GitHub
-* Render
+React • Vite • JavaScript • Node.js • REST APIs • JWT Authentication • PostgreSQL • Neon • Axios • HTML5 • CSS3 • Git & GitHub • Render
 
-### Key Features
+**Key Features**
 
-* 🔐 User registration and authentication
-* 🎫 JWT-based authentication
-* 📝 CRUD operations
-* 📊 Application pipeline and status tracking
-* 🔎 Search and filtering
-* 📅 Interview tracking
-* 🗒️ Application notes
-* 📱 Responsive dashboard
-* 🗄️ PostgreSQL database integration
-* 🔗 REST API integration
-* 🚀 Production deployment
+- User registration and authentication
+- JWT-based authentication
+- Create, read, update and delete (CRUD) operations
+- Application pipeline and status tracking
+- Search and filtering
+- Interview tracking
+- Application notes
+- Responsive dashboard
+- PostgreSQL database integration
+- REST API integration
+- Production deployment
 
-### Project Links
+**Project Links**
 
-🌐 **Live Demo:** https://job-application-tracker-0tmv.onrender.com/
-
-💻 **Source Code:** https://github.com/clinton05onyango/job-application-tracker
+- 🌐 **Live Demo:** https://job-application-tracker-0tmv.onrender.com/
+- 💻 **Source Code:** https://github.com/clinton05onyango/job-application-tracker
 
 ---
 
 ## 🛠️ Technical Skills
 
-### Frontend Development
+**Frontend Development**
 
 React • JavaScript • Vite • Axios • HTML5 • CSS3 • Responsive Web Design
 
-### Backend Development
+**Backend Development**
 
-Node.js • PHP • Python • REST APIs • JWT Authentication • API Integration
+PHP • Node.js • Python • REST APIs • JWT Authentication • API Integration
 
-### Databases
+**Databases**
 
 PostgreSQL • MySQL • SQL • Database Design • CRUD Operations
 
-### Development Tools
+**Software Testing & QA**
 
-Git • GitHub • VS Code • XAMPP • Render
+Manual Testing • Functional Testing • Regression Testing • UI Testing • Web Testing • Android Testing • API Testing • Bug Reporting
 
-### Software Testing
+**Development Tools**
 
-Manual Testing • Functional Testing • Regression Testing • Web Testing • Android Testing • Bug Reporting • API Testing
+Git • GitHub • Visual Studio Code • XAMPP • Render
 
 ---
 
 ## 📚 Other Projects
 
+### 🛒 RukuShop — E-Commerce Web Application
+
+A database-driven e-commerce application designed to support online shopping, customer management, product administration and order processing.
+
+**Key Features**
+
+- Customer registration and authentication
+- Email OTP verification
+- Product management
+- Shopping cart functionality
+- Checkout workflows
+- Order management
+- Customer profiles
+- Wishlist and product reviews
+- M-Pesa payment integration
+- Transaction processing
+
+**Technologies:** PHP • MySQL • JavaScript • HTML5 • CSS3
+
+🌐 **Live Website:** https://zaforintu.com/
+
 ### 🎓 Kenya Education Platform
 
-An education-focused web application designed to provide students with centralized access to learning and revision resources.
+An education-focused web application designed to provide students with centralized access to learning resources, revision materials and examination features.
 
-### Key Areas
+**Key Features**
 
-* User authentication
-* Student and administrator dashboards
-* Courses and learning resources
-* Examinations and questions
-* Student progress tracking
-* Notifications
-* Revision features
-* Database-driven content management
-
-**Technologies:** PHP • MySQL • JavaScript • HTML5 • CSS3
-
-🌐
----
-
-### 🛒 RukuShop
-
-A database-driven e-commerce web application focused on product management, customers, shopping cart functionality, checkout, orders, authentication, and business workflows.
-
-### Key Areas
-
-* Customer registration and authentication
-* OTP-based verification
-* Product management
-* Shopping cart
-* Checkout
-* Order management
-* Customer profiles
-* Database-driven workflows
-* M-Pesa payment integration
-* Transaction processing
+- User authentication
+- Student and administrator dashboards
+- Courses and learning resources
+- Examinations and question management
+- Student progress tracking
+- Notifications
+- Revision features
+- Database-driven content management
 
 **Technologies:** PHP • MySQL • JavaScript • HTML5 • CSS3
-
-🌐 **Live Demo:** https://zaforintu.com/
-
----
 
 ### 💳 ClintonFSR — Fintech Wallet & M-Pesa Integration
 
-A fintech development project involving digital wallet functionality, transaction processing, and M-Pesa payment integration.
+A fintech development project focused on digital wallet functionality, payment processing and mobile money integration.
 
-### Key Areas
+**Key Features**
 
-* Wallet management
-* Transaction processing
-* Deposits
-* M-Pesa STK Push
-* Payment callbacks
-* Transaction verification
-* Database processing
-* REST API integration
+- Wallet management
+- Transaction processing
+- Deposits
+- M-Pesa STK Push integration
+- Payment callbacks
+- Transaction verification
+- Database transaction processing
+- REST API integration
 
 **Technologies:** PHP • MySQL • JavaScript • APIs
 
-🌐 
+---
 
-## 🧪 QA & Software Testing
+## 🧪 QA & Software Testing Experience
 
-Alongside software development, I have hands-on experience with manual application testing, including Android and web application testing.
+I have hands-on experience testing web and Android applications, validating functionality, identifying defects and documenting test results.
 
-My testing experience includes:
+**Testing Areas**
 
-* Functional testing
-* Regression testing
-* UI and usability testing
-* Android application testing
-* Test case execution
-* Bug identification and reproduction
-* Clear bug reporting
-* Steps to reproduce
-* Expected vs. actual results
-* Screenshot and video evidence
-* Release verification
-* API testing
+- Functional testing
+- Regression testing
+- UI and usability testing
+- Android application testing
+- Web application testing
+- Test case execution
+- Bug identification and reproduction
+- API testing
+- Expected versus actual result documentation
+- Screenshot and video evidence
+- Fix verification and release testing
 
-I focus on reproducing issues accurately, documenting findings clearly, and verifying that fixes work as expected.
+I focus on accurate issue reproduction, clear documentation and effective communication of software defects.
 
 ---
 
-## 🎯 Currently
+## 🎯 Professional Focus
 
-* 🎓 Studying Computer Science
-* 💻 Building full-stack web applications
-* 🔧 Improving software engineering and problem-solving skills
-* 🗄️ Working with relational databases and REST APIs
-* 🔐 Learning and implementing secure authentication systems
-* 🧪 Improving software testing and QA practices
-* 🚀 Building production-oriented portfolio projects
-* 🌍 Open to remote software development and QA opportunities
+- Building full-stack web applications
+- Developing backend systems and REST APIs
+- Designing and integrating relational databases
+- Implementing authentication and security features
+- Integrating payment systems and third-party APIs
+- Developing e-commerce and fintech applications
+- Testing, debugging and improving application quality
+- Building reliable and maintainable software
+
+🌍 **Open to remote software development and QA opportunities, freelance projects and professional collaborations worldwide, including opportunities open to Kenya-based professionals.**
 
 ---
 
-## 📊 What I Enjoy Building
+## 💡 What I Enjoy Building
 
-* Full-stack web applications
-* REST APIs
-* Authentication systems
-* Database-driven applications
-* E-commerce platforms
-* Payment integrations
-* Dashboards and CRUD systems
-* Education platforms
-* Fintech applications
-* Testing and debugging workflows
+- Full-stack web applications
+- Backend services and REST APIs
+- Authentication systems
+- Database-driven platforms
+- E-commerce applications
+- Payment integrations
+- Fintech and digital wallet systems
+- Education platforms
+- Dashboards and management systems
+- Software testing and debugging workflows
 
 ---
 
 ## 📫 Connect With Me
 
-💻 **GitHub:** https://github.com/clinton05onyango
-
-🔗 **LinkedIn:** https://www.linkedin.com/in/clinton-undefined-7b807642a
+- 💻 **GitHub:** https://github.com/clinton05onyango
+- 🔗 **LinkedIn:** https://www.linkedin.com/in/clinton-undefined-7b807642a
 
 ---
 
 ⭐ Thanks for visiting my profile!
 
-I'm interested in building useful software, solving real-world problems, learning new technologies, and collaborating on meaningful projects.
+I enjoy building useful software, solving technical challenges, exploring new technologies and collaborating on projects that create practical value.
